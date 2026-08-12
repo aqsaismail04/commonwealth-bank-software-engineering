@@ -1,0 +1,30 @@
+* {
+  font-family: "Lucida Sans", "Gill Sans", sans-serif;
+}
+
+body {
+  background-color: #EBEBEB;
+  color: #1E1E1E;
+  margin: 30px;
+}
+
+h1 {
+  background-color: #FFCC00;
+  color: #1E1E1E;
+  font-size: 70pt;
+  padding: 20px;
+}
+
+h2 {
+  background-color: #FFFF00;
+  color: #1E1E1E;
+  font-size: 38pt;
+  padding: 10px;
+}
+
+p {
+  background-color: #FFFFFF;
+  color: #1E1E1E;
+  font-size: 18pt;
+  padding: 15px;
+}
